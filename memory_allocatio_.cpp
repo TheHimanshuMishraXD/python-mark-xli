@@ -9,6 +9,9 @@ class shop{
     void getprice(void);
     void setprice(void);
 };
+void shop :: getprice(void){
+    cout<<"enter id of your item"<<endl;
+}
 
 
 int main()
