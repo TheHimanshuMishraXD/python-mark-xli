@@ -14,6 +14,7 @@ void shop :: getprice(void){
     cin>>itemid[counter];
     cout<<"enter price of your item"<<endl;
     cin>>itemprice[counter];
+    counter++;
 }
 
 
