@@ -6,8 +6,8 @@ class shop{
     int counter;
     public:
     void initcounter(void){counter =0;}
-    void getprice(void);
     void setprice(void);
+    void display(void);
 };
 void shop :: getprice(void){
     cout<<"enter id of your item"<<endl;
