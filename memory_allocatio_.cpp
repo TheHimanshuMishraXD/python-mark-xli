@@ -26,7 +26,8 @@ void shop :: displayprice(void){
 
 int main()
 {  shop dukaan;
-    dukaan.setprice()
+    dukaan.setprice();
+    dukaan.setprice();
     
     return 0;
 }
