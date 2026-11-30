@@ -11,6 +11,7 @@ class shop{
 };
 void shop :: getprice(void){
     cout<<"enter id of your item"<<endl;
+    cin>>itemid<<endl;
 }
 
 
