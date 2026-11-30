@@ -8,7 +8,7 @@ class shop{
     void initcounter(void){counter =0;}
     void getprice(void);
     void setprice(void);
-}
+};
 
 
 int main()
