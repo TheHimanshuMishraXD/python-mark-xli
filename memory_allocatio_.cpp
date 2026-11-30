@@ -16,7 +16,9 @@ void shop :: setprice(void){
     cin>>itemprice[counter];
     counter++;
 }
-
+void shop :: displayprice(void){
+    
+}
 
 int main()
 {
