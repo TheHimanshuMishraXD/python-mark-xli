@@ -29,6 +29,7 @@ int main()
     dukaan.setprice();
     dukaan.setprice();
     dukaan.setprice();
+    dukaan.displayprice();
     
     return 0;
 }
