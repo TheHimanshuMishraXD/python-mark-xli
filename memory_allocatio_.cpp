@@ -19,7 +19,7 @@ void shop :: setprice(void){
 void shop :: displayprice(void){
     for (size_t i = 0; i < counter; i++)
     {
-        cout<<"the price of item with id"<<itemid[i]<<"is"<<itemprice[i];
+        cout<<"the price of item with id"<<itemid[i]<<"is"<<itemprice[i];<<endl;
     }
     
 }
