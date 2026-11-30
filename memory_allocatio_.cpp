@@ -17,6 +17,10 @@ void shop :: setprice(void){
     counter++;
 }
 void shop :: displayprice(void){
+    for (size_t i = 0; i < counter; i++)
+    {
+        /* code */
+    }
     
 }
 
