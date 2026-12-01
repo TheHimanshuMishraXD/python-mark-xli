@@ -10,7 +10,7 @@ class shop{
     void displayprice(void);
 };
 void shop :: setprice(void){
-    cout<<"enter id of your item"<<counter<<endl;
+    cout<<"enter id of your item"<<counter+1<<endl;
     cin>>itemid[counter];
     cout<<"enter price of your item"<<endl;
     cin>>itemprice[counter];
@@ -33,3 +33,7 @@ int main()
     
     return 0;
 }
+
+
+
+
