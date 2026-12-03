@@ -52,7 +52,7 @@ def tables(n):
         print(f"{i} * {n} = {i*n}")
 
 if __name__ == "__main__":
-
+    
     p1 = multiprocessing.Process(target = tables , args = [2])
     p2 = multiprocessing.Process(target = tables , args = [5])
     p3 = multiprocessing.Process(target = tables , args = [10])
