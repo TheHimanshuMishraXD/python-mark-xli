@@ -52,7 +52,7 @@ def tables(n):
         print(f"{i} * {n} = {i*n}")
 
 if __name__ == "__main__":
-    
+
     p1 = multiprocessing.Process(target = tables , args = [2])
     p2 = multiprocessing.Process(target = tables , args = [5])
     p3 = multiprocessing.Process(target = tables , args = [10])
@@ -121,6 +121,9 @@ if __name__ == "__main__":
 # - join() se completion ensure karo.
 # - Sabhi downloads complete hone par final message print karo.
 # Extra: requests.get() mein timeout aur status checking bhi add karna.
+
+
+                          
 
 
                           
