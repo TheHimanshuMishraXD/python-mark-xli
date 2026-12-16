@@ -37,4 +37,4 @@ info = { 'name' : 'himanshu' , 'age' : 20 , 'collage' : 'iit'
 print(info.items())
 
 for key, value in info.items():
-    print(f"the value is coresponding to the key {key} and values is {value}")
+    print(f"the value is coresponding to the key {key} and values is {value}")          
