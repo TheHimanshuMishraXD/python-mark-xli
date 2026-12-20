@@ -17,7 +17,7 @@
 # Ek list mein students ke marks diye gaye hain. enumerate() ka use karke marks print karo. Jab index 3 ho, toh "Himanshu Awesome" print karo
 # marks = [12,13,14,15,78,41]
 
-    
+           
 # for index, mark in enumerate(marks):
 #     print(mark)
 #     if(index==3):
