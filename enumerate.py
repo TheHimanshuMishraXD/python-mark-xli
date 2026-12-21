@@ -43,7 +43,7 @@
 
 # Har number print karo.
 
-# Jab index even ho, toh "Even Position" print karo.
+# Jab index even ho, toh "Even Position" print karo.    
 
 
 
