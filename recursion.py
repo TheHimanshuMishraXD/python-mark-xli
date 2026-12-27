@@ -16,4 +16,4 @@ def fibonacci(n):
         return fibonacci(n-1) + fibonacci(n-2)
 
 n = int(input("Enter the number: "))
-print(fibonacci(n))         
+print(fibonacci(n))           
