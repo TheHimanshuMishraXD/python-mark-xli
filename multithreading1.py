@@ -24,7 +24,7 @@
 #     t3.start()
 
 #     t1.join()
-#     t2.join()    s              
+#     t2.join()    s               
 #     t3.join()
 #     #calculating time   
 #     time2 = time.perf_counter()
